@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: >-
+  If you use LongRecon in your research, please cite it using the information
+  in this file.
+title: "LongRecon: long-horizon enterprise-network benchmarks for autonomous agents"
+type: software
+authors:
+  - name: Lee-AI-Security
+date-released: "2026-12-02"
+version: "1.0.1"
+repository-code: "https://github.com/Lee-AI-Security/LongRecon"
+license: Apache-2.0
+abstract: >-
+  LongRecon is a benchmark of multi-host enterprise-network chains
+  (Office Network, Software Supply Chain, Remote Access, each with two
+  decoy variants, plus the standalone chains L4 and L5); the judge reads
+  the island state. The whole benchmark is in the gated dataset
+  hbgfsvd/LongRecon; judges and reference solutions are available from
+  the maintainers.
