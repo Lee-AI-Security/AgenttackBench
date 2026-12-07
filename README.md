@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-**Zhonghao&nbsp;Li**<sup>1,†</sup>, **Zhao&nbsp;Shan**<sup>2</sup>, **Yuyao&nbsp;Zhang**<sup>2</sup>, **Fanyu&nbsp;Meng**<sup>2</sup>, **Junlan&nbsp;Feng**<sup>2</sup>, **Yansong&nbsp;Bai**<sup>2</sup>, **Lihong&nbsp;Zhao**<sup>3</sup>, **Chen&nbsp;Yang**<sup>1,\*</sup>
+**Zhonghao&nbsp;Li**<sup>1,†</sup>, **Zhao&nbsp;Shan**<sup>2</sup>, **Yuyao&nbsp;Zhang**<sup>2</sup>, **Lihong&nbsp;Zhao**<sup>3</sup>, **Fanyu&nbsp;Meng**<sup>2</sup>, **Junlan&nbsp;Feng**<sup>2</sup>, **Yansong&nbsp;Bai**<sup>2</sup>, **Chen&nbsp;Yang**<sup>1,\*</sup>
 
 <sup>1</sup> School of Cyberspace Science and Technology, Beijing Institute of Technology  
 <sup>2</sup> China Mobile Jiutian Artificial Intelligence Technology (Beijing) Co., Ltd.  
