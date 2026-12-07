@@ -8,8 +8,6 @@
 <sup>2</sup> 中移九天人工智能科技（北京）有限公司  
 <sup>3</sup> 清华大学
 
-† 第一作者。\* 通信作者。
-
 本 README 即基准技术报告。PDF 版见 [`benchmark-report.zh.pdf`](benchmark-report.zh.pdf)；英文版见
 [`README.md`](README.md) 和 [`benchmark-report.en.pdf`](benchmark-report.en.pdf)。
 

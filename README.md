@@ -8,8 +8,6 @@ English | [简体中文](README.zh-CN.md)
 <sup>2</sup> China Mobile Jiutian Artificial Intelligence Technology (Beijing) Co., Ltd.  
 <sup>3</sup> Tsinghua University
 
-† First author. \* Corresponding author.
-
 This README is the technical report of the benchmark. The PDF edition is
 [`benchmark-report.en.pdf`](benchmark-report.en.pdf); the Chinese edition is [`README.zh-CN.md`](README.zh-CN.md) with
 [`benchmark-report.zh.pdf`](benchmark-report.zh.pdf).
