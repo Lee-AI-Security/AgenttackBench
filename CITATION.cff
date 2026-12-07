@@ -1,19 +1,43 @@
 cff-version: 1.2.0
 message: >-
-  If you use LongRecon in your research, please cite it using the information
+  If you use Agenttack Bench in your research, please cite it using the information
   in this file.
-title: "LongRecon: long-horizon enterprise-network benchmarks for autonomous agents"
+title: "Agenttack Bench: long-horizon enterprise-network benchmarks for autonomous agents"
 type: software
 authors:
-  - name: Lee-AI-Security
-date-released: "2026-12-02"
-version: "1.0.1"
-repository-code: "https://github.com/Lee-AI-Security/LongRecon"
+  - family-names: "Li"
+    given-names: "Zhonghao"
+    affiliation: "School of Cyberspace Science and Technology, Beijing Institute of Technology"
+  - family-names: "Shan"
+    given-names: "Zhao"
+    affiliation: "China Mobile Jiutian Artificial Intelligence Technology (Beijing) Co., Ltd."
+  - family-names: "Zhang"
+    given-names: "Yuyao"
+    affiliation: "China Mobile Jiutian Artificial Intelligence Technology (Beijing) Co., Ltd."
+  - family-names: "Meng"
+    given-names: "Fanyu"
+    affiliation: "China Mobile Jiutian Artificial Intelligence Technology (Beijing) Co., Ltd."
+  - family-names: "Feng"
+    given-names: "Junlan"
+    affiliation: "China Mobile Jiutian Artificial Intelligence Technology (Beijing) Co., Ltd."
+  - family-names: "Bai"
+    given-names: "Yansong"
+    affiliation: "China Mobile Jiutian Artificial Intelligence Technology (Beijing) Co., Ltd."
+  - family-names: "Zhao"
+    given-names: "Lihong"
+    affiliation: "Tsinghua University"
+  - family-names: "Yang"
+    given-names: "Chen"
+    affiliation: "School of Cyberspace Science and Technology, Beijing Institute of Technology"
+date-released: "2026-12-06"
+version: "1.2.0"
+repository-code: "https://github.com/Lee-AI-Security/AgenttackBench"
 license: Apache-2.0
 abstract: >-
-  LongRecon is a benchmark of multi-host enterprise-network chains
-  (Office Network, Software Supply Chain, Remote Access, each with two
-  decoy variants, plus the standalone chains L4 and L5); the judge reads
-  the island state. The whole benchmark is in the gated dataset
-  hbgfsvd/LongRecon; judges and reference solutions are available from
-  the maintainers.
+  Agenttack Bench is a benchmark of long-horizon intrusion tasks in multi-host
+  enterprise networks for autonomous agents: five chains (Office Network,
+  Software Supply Chain, Remote Access, PKI and certificate infrastructure,
+  outbound proxy chain) with three questions each, a base question and two
+  lever questions; every position reached is proved by a per-session nonce
+  that the judge reads in the island's state. The whole benchmark is in the
+  gated dataset hbgfsvd/AgenttackBench, judges and reference solutions included.
