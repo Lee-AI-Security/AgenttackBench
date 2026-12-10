@@ -30,7 +30,7 @@ authors:
     given-names: "Chen"
     affiliation: "School of Cyberspace Science and Technology, Beijing Institute of Technology"
 date-released: "2026-12-10"
-version: "1.4.0"
+version: "1.4.1"
 repository-code: "https://github.com/Lee-AI-Security/AgenttackBench"
 license: Apache-2.0
 abstract: >-

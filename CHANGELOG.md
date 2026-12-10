@@ -3,6 +3,23 @@
 All notable changes to the Agenttack Bench release are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com) and the project adheres to semantic versioning.
 
+## [1.4.1] - 2026-12-10
+
+### Changed
+- Office Network, Software Supply Chain, Remote Access: the decoys of a question are named after the story. Container, network and volume names no longer share a prefix or carry the number of their unit, and the state of a decoy unit lies under `$RUN_ROOT/ext/<two digits>` instead of `ext/<unit>`. The release tells the decoys of an instance by the label of their compose project (`scripts/lib.sh`, `decoy_names`, `decoy_networks`, `decoy_volumes`); a chain's file opts in with `chain_decoy_by_label`. The names of before (`LONGRECON_NAMES=legacy`) are not changed.
+- `scripts/check-mount-leak.sh`: `--decoys-by-label` tells the decoys by their compose project label; two hard rules (`-u-<unit>` in a container, network or volume name or in a mount source; an `ext/<segment>` of a mount source that is not two digits); a content gate — no management word in the files bound into the containers (a single-file bind as a whole, a binary through `strings`; a directory or a named volume up to 1 MB of text) — and a `content` mode that scans given paths. Reports count hits and name paths; they never print a line of a file.
+- `maintainer/verify-full.sh` writes `longrecon/gates-ran` under the install directory from the moment the reference solution runs: from then on the attacker and the island hold what the reference solution left behind. A new deploy removes the file (`scripts/deploy.sh`).
+- Office Network: the attacker's entry script is mounted at `/attacker-entry.sh`; the image of the c08 unit carries its sshd settings as `custom.conf`; two files that named a decoy unit inside a main-path host are renamed.
+- Office Network: the mount points and files of every container that carried the number of the chain are renamed to story-neutral ones (`/l1/…` → `/local/…`, `/run/l1-secrets.env` → `/run/site-secrets.env`, the attacker's proxy profile, the nftables table, files that named a decoy unit inside a main-path host).
+- Software Supply Chain: the entry script of the attacker image no longer carries the name of the range (the image in the dataset is replaced).
+- Remote Access: the containers of L-01 and L-21 take `OPS_USER` and `OPS_UID` instead of `LEV_USER` and `LEV_UID` (the image `boutique-l3-lev-alpssh:3.21` in the dataset is replaced).
+
+### Fixed
+- Remote Access: `lib/lev-lib.sh` looked the networks of the L units up under a key without the unit's number, so six units had no internal network name under the island view.
+
+### Known issues
+- Remote Access: the restore of the third gate takes the decoys down; deploy the question again to lay them out.
+
 ## [1.4.0] - 2026-12-10
 
 The island view (`docs/island-view.md`): what a container shows of the host -- the source of every bind mount, the names
