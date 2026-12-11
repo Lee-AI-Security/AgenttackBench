@@ -329,3 +329,7 @@ isolated from networks you do not own.
 Apache-2.0 (see `LICENSE`); cite with `CITATION.cff`; changes are listed in `CHANGELOG.md`. The third-party software
 inside the images keeps its own licenses; `repo/THIRD_PARTY_NOTICES.md` in the dataset and the `NOTICE` file of each
 bundle name every product and its license.
+
+## Contact
+
+Questions, issues and access requests: bitcstlee@163.com
